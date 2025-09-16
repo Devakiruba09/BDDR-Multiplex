@@ -1,0 +1,5 @@
+{
+  "name": "BDDR multiplex",
+  "description": "A modern movie ticket booking application that allows users to select from a list of current movies, view seating arrangements, and book tickets for different classes with dynamic pricing.",
+  "requestFramePermissions": []
+}
